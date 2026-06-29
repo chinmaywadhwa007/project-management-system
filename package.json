@@ -3,8 +3,11 @@
   "version": "1.0.0",
   "description": "project management application for beginner ",
   "main": "index.js",
+  "type": "module",
+ 
   "scripts": {
-    "run": "node index.js"
+    "dev": "nodemon index.js",
+    "start": "node index.js"
   },
   "keywords": [
     "backend",
@@ -13,6 +16,11 @@
   "author": "chinmay wadhwa",
   "license": "ISC",
   "devDependencies": {
+    "nodemon": "^3.1.14",
     "prettier": "3.8.5"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
   }
 }
